@@ -2,7 +2,9 @@ This is a list of the commands that can be used to control the MusicBot. You can
 
 !command [optional argument] [multiple | choice | argument] <required argument>
 
-**Commands**
+***
+
+# **Commands**
 
 * !help [command]
 
