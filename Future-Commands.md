@@ -19,3 +19,11 @@ Again, straight forward. Allows you to ban people within the server. Bot admin p
 Can do your math homework! 
 
 ***
+
+# Ideas
+
+***
+
+* Minigame features
+* Game intergration (Roblox, CSGO and a few others)
+* Reward system
