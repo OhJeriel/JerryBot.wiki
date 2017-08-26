@@ -2,7 +2,7 @@
 
 **!command [optional argument] [multiple | choice | argument] <required argument>**
 
-***
+-------
 
 # **Commands**
 
