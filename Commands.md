@@ -1,12 +1,10 @@
-This is a list of the commands that can be used to control the MusicBot. You cannot use commands in private messages. Every command starts with the prefix that you configured. This page assumes your prefix is !, the default.
+**This is a list of the commands that can be used to control the MusicBot. You cannot use commands in private messages. Every command starts with the prefix that you configured. This page assumes your prefix is !, the default.**
 
-!command [optional argument] [multiple | choice | argument] <required argument>
+**!command [optional argument] [multiple | choice | argument] <required argument>**
 
 ***
 
 # **Commands**
-
-***
 
 * !help [command]
 
